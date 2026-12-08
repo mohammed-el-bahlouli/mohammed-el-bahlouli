@@ -46,6 +46,9 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mohammed-el-bahlouli&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammed-el-bahlouli&layout=compact&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohammed-el-bahlouli&theme=default" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohammed-el-bahlouli&theme=default" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=mohammed-el-bahlouli&hide_border=true" alt="GitHub streak" />
 </p>
